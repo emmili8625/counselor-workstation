@@ -1,0 +1,155 @@
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.welcome {
+  margin-bottom: 28px;
+}
+.welcome h1 {
+  font-size: 26px;
+  color: var(--color-text);
+  margin: 0 0 4px;
+  font-weight: 600;
+}
+.welcome p {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+@media (max-width: 900px) {
+  .statsRow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.statCard {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 20px;
+  position: relative;
+}
+.statValue {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+.statUnit {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+  margin-left: 4px;
+}
+.statLabel {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin-top: 4px;
+}
+.statTrend {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 13px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.quickGrid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 12px;
+  margin-bottom: 32px;
+}
+@media (max-width: 1100px) {
+  .quickGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.quickCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 18px 12px;
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.quickCard:hover {
+  border-color: var(--color-primary-light);
+  box-shadow: var(--shadow);
+  transform: translateY(-1px);
+}
+.quickIcon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  font-size: 20px;
+}
+.quickLabel {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  text-align: center;
+}
+
+.bottomRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+@media (max-width: 900px) {
+  .bottomRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+.recentDocs, .reminders {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 28px 0;
+  color: var(--color-text-muted);
+}
+.emptyState .hint {
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.reminderList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.reminderItem {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  padding: 8px 12px;
+  background: var(--color-bg);
+  border-radius: var(--radius-sm);
+}

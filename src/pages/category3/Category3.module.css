@@ -1,0 +1,63 @@
+.page { max-width: 900px; margin: 0 auto; }
+.title { font-size: 20px; font-weight: 600; margin-bottom: 18px; }
+
+.toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 12px; }
+
+.btnPrimary { background: var(--color-primary); color: #fff; border: none; padding: 8px 18px; border-radius: var(--radius-sm); font-size: 13px; font-weight: 500; cursor: pointer; white-space: nowrap; }
+.btnPrimary:hover { background: var(--color-primary-light); }
+.btnSm { background: none; border: 1px solid var(--color-border); padding: 4px 12px; border-radius: var(--radius-sm); font-size: 12px; color: var(--color-text-secondary); cursor: pointer; }
+.btnSm:hover { background: var(--color-bg-hover); }
+.btnSmPrimary { background: var(--color-primary-lighter); border: 1px solid var(--color-primary-light); padding: 4px 12px; border-radius: var(--radius-sm); font-size: 12px; color: var(--color-primary); cursor: pointer; }
+.btnSmDanger { background: none; border: 1px solid transparent; padding: 4px 12px; border-radius: var(--radius-sm); font-size: 12px; color: var(--color-danger); cursor: pointer; }
+.btnSmDanger:hover { background: var(--color-danger-bg); }
+.btnCancel { background: none; border: 1px solid var(--color-border); padding: 8px 18px; border-radius: var(--radius-sm); font-size: 13px; color: var(--color-text-secondary); cursor: pointer; }
+.btnOutline { background: none; border: 1px solid var(--color-primary); color: var(--color-primary); padding: 8px 18px; border-radius: var(--radius-sm); font-size: 13px; cursor: pointer; }
+.select { padding: 8px 12px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-size: 13px; background: var(--color-bg-card); color: var(--color-text); }
+
+.alert { background: var(--color-warning-bg); border: 1px solid rgba(212, 160, 23, 0.2); padding: 14px 18px; border-radius: var(--radius); margin-bottom: 20px; font-size: 14px; font-weight: 500; }
+
+.list { display: flex; flex-direction: column; gap: 10px; }
+
+.reminderCard { display: flex; justify-content: space-between; align-items: center; background: var(--color-bg-card); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 16px 20px; }
+.reminderCard.disabled { opacity: 0.5; }
+.reminderInfo h3 { font-size: 14px; font-weight: 500; margin-bottom: 4px; }
+.meta { display: flex; gap: 16px; font-size: 12px; color: var(--color-text-muted); }
+.actions { display: flex; gap: 6px; flex-shrink: 0; }
+
+.note { margin-top: 24px; padding: 14px 18px; background: var(--color-info-bg); border-radius: var(--radius); font-size: 13px; color: var(--color-info); }
+
+/* Skill Links */
+.skillGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+.skillCard { background: var(--color-bg-card); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 20px; cursor: pointer; transition: all 0.2s; text-decoration: none; display: block; }
+.skillCard:hover { border-color: var(--color-primary-light); box-shadow: var(--shadow); transform: translateY(-1px); }
+.skillIcon { font-size: 32px; margin-bottom: 10px; }
+.skillCard h3 { font-size: 15px; font-weight: 600; margin-bottom: 4px; color: var(--color-text); }
+.skillCard p { font-size: 12px; color: var(--color-text-muted); }
+
+/* News / Policy / Quiz cards */
+.contentCard { background: var(--color-bg-card); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 20px; margin-bottom: 14px; }
+.contentCard h3 { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+.contentMeta { font-size: 12px; color: var(--color-text-muted); margin-bottom: 10px; display: flex; gap: 12px; }
+.contentCard p { font-size: 13px; color: var(--color-text-secondary); line-height: 1.7; }
+.source { font-size: 12px; color: var(--color-primary); margin-top: 8px; font-weight: 500; }
+
+/* Quiz */
+.quizCard { background: var(--color-bg-card); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 24px; margin-bottom: 20px; }
+.quizSection { margin-bottom: 24px; }
+.quizSection h3 { font-size: 16px; font-weight: 600; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--color-border); }
+.question { margin-bottom: 16px; padding: 12px; background: var(--color-bg); border-radius: var(--radius-sm); }
+.question p { font-size: 13px; font-weight: 500; margin-bottom: 8px; }
+.options { display: flex; flex-direction: column; gap: 4px; margin-left: 12px; }
+.option { font-size: 13px; color: var(--color-text-secondary); padding: 3px 0; }
+.answer { font-size: 13px; color: var(--color-success); font-weight: 500; margin-top: 6px; padding: 6px 10px; background: var(--color-success-bg); border-radius: 6px; }
+
+.caseStudy { font-size: 13px; color: var(--color-text-secondary); line-height: 1.7; margin-bottom: 12px; white-space: pre-wrap; }
+.caseAnswer { font-size: 13px; background: var(--color-bg); padding: 14px; border-radius: var(--radius-sm); line-height: 1.7; border-left: 3px solid var(--color-primary-light); }
+
+.empty { text-align: center; padding: 60px 0; }
+.emptyIcon { font-size: 48px; margin-bottom: 12px; }
+
+.form { display: flex; flex-direction: column; gap: 6px; }
+.form label { font-size: 13px; font-weight: 500; color: var(--color-text-secondary); margin-top: 8px; }
+.form input, .form select { padding: 10px 14px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-size: 14px; background: var(--color-bg); }
+.formBtns { display: flex; gap: 10px; justify-content: flex-end; margin-top: 16px; }

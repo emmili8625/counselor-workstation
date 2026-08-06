@@ -1,0 +1,140 @@
+.group {
+  border-bottom: 1px solid var(--color-border);
+}
+.group:last-child {
+  border-bottom: none;
+}
+
+.groupHeader {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  background: none;
+  border: none;
+  color: var(--color-text);
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.groupHeader:hover {
+  background: var(--color-bg-hover);
+}
+
+.arrow {
+  font-size: 10px;
+  width: 14px;
+  text-align: center;
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+}
+
+.groupTitle {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.groupItems {
+  padding: 0 0 4px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  padding: 7px 14px 7px 28px;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  transition: all 0.15s;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.item:hover {
+  background: var(--color-bg-hover);
+  color: var(--color-text);
+}
+.active {
+  background: var(--color-primary-lighter) !important;
+  color: var(--color-primary) !important;
+  font-weight: 500;
+}
+
+.externalIcon {
+  margin-left: auto;
+  font-size: 11px;
+  opacity: 0.5;
+}
+
+/* SubGroups */
+.subGroup {}
+.subHeader {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 14px 6px 28px;
+  background: none;
+  border: none;
+  color: var(--color-text-secondary);
+  font-size: 12.5px;
+  text-align: left;
+  cursor: pointer;
+}
+.subHeader:hover {
+  background: var(--color-bg-hover);
+}
+
+.subItems {}
+.subItem {
+  display: block;
+  padding: 5px 14px 5px 42px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.subItem:hover {
+  color: var(--color-text);
+  background: var(--color-bg-hover);
+}
+.subItem.active {
+  color: var(--color-primary);
+  font-weight: 500;
+}
+
+/* Collapsed mode */
+.collapsedGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 0;
+  gap: 4px;
+}
+.collapsedItem {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  text-decoration: none;
+}
+.collapsedItem:hover {
+  background: var(--color-bg-hover);
+  color: var(--color-text);
+}
+.activeCollapsed {
+  background: var(--color-primary-lighter);
+  color: var(--color-primary);
+}
