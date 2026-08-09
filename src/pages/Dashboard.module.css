@@ -153,3 +153,137 @@
   background: var(--color-bg);
   border-radius: var(--radius-sm);
 }
+
+/* New components */
+.section {
+  margin-bottom: 28px;
+}
+
+.majorBar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.majorItem {}
+.majorLabel {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin-bottom: 4px;
+}
+.majorTrack {
+  height: 8px;
+  background: var(--color-bg-sidebar);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.majorFill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.6s ease;
+}
+
+.miniStats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.miniItem {
+  text-align: center;
+  padding: 12px 8px;
+  background: var(--color-bg);
+  border-radius: var(--radius-sm);
+}
+.miniVal {
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+.miniLbl {
+  display: block;
+  font-size: 11px;
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+
+.panel {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+/* Work section grid */
+.workGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 28px;
+}
+@media (max-width: 1100px) { .workGrid { grid-template-columns: repeat(2, 1fr); } }
+.workCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.workCard:hover { border-color: var(--color-primary-light); box-shadow: var(--shadow); }
+.workIcon { font-size: 24px; flex-shrink: 0; }
+.workInfo { flex: 1; min-width: 0; }
+.workLabel { font-size: 14px; font-weight: 600; margin-bottom: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.workDesc { font-size: 11px; color: var(--color-text-muted); margin-bottom: 4px; }
+.workMeta { font-size: 11px; color: var(--color-primary); font-weight: 500; }
+
+/* Competition rows */
+.compRow {
+  display: flex;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 13px;
+}
+.compRow:last-child { border-bottom: none; }
+.compName { font-weight: 600; color: var(--color-text); white-space: nowrap; flex-shrink: 0; min-width: 140px; }
+.compItems { color: var(--color-text-secondary); line-height: 1.5; }
+
+/* Recent docs */
+.recentList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.recentItem {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+.recentName { color: var(--color-text); }
+.recentDate { color: var(--color-text-muted); font-size: 12px; flex-shrink: 0; }
+
+/* Reminder list kept for reference */
+.reminderList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.reminderItem {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  padding: 8px 12px;
+  background: var(--color-bg);
+  border-radius: var(--radius-sm);
+}
